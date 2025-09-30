@@ -1,17 +1,5 @@
 #!/bin/sh
 
-# todo:
-#      add option to change default ddev domain name
-#      add a default wordpress gitignore file
-#      turn this into an all-in-one ddev management script
-#      add option to list existing ddev projects
-#      add option to update ddev
-#      add option to backup/restore projects
-#      add option to prune snapshots
-#      add option to delete ddev project
-
-
-
 # === Project name prompt with validation ===
 # Allowed chars: A-Z a-z 0-9 -
 # Reject empty, spaces, and any other special characters
