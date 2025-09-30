@@ -1,6 +1,6 @@
 # TODO
 
--   [ ] Set the WordPress admin password
+-   [x] Set the WordPress admin password
 -   [ ] Add option to change default DDEV domain name
 -   [ ] Add a default WordPress gitignore file
 -   [ ] Turn this into an all-in-one DDEV management script

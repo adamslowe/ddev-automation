@@ -66,9 +66,15 @@ IFS= read -r reply
 
 # Ask for admin username, default = 'admin_{projectname}'
 admin_user="admin_${clean_projectname}"
-printf 'Enter admin username [%s]: ' "$admin_user" 
+printf 'Enter admin username [%s]: ' "$admin_user"
 IFS= read -r reply
-[ -n "$reply" ] && admin_user="$reply" 
+[ -n "$reply" ] && admin_user="$reply"
+
+# Ask for admin password, default = 'password'
+admin_password="password"
+printf 'Enter admin password [%s]: ' "$admin_password"
+IFS= read -r reply
+[ -n "$reply" ] && admin_password="$reply"
 
 # Ask about changing default WordPress options
 change_options="y"
@@ -131,7 +137,7 @@ ddev wp core install \
     --title="$site_title" \
     --admin_user="$admin_user" \
     --admin_email="admin@${projectname}.site" \
-    --admin_password=admin
+    --admin_password="$admin_password"
 
 # Configure WordPress
 # wp Config Settings
@@ -244,6 +250,7 @@ fi
 printf '\n### Here is the information about your project: ### \n'
 printf 'Project name is: %s\n' "$projectname"
 printf 'Admin username is: %s\n' "$admin_user"
+printf 'Admin password is: %s\n' "$admin_password"
 printf 'Site title is: %s\n' "$site_title"
 printf 'PHP version: %s\n' "$php_version"
 printf 'Changing default WordPress options: %s\n' "$change_options"

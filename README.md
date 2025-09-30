@@ -38,9 +38,10 @@ Follow the interactive prompts to configure your WordPress project:
 4. **Snapshot on stop** - Automatic backups when stopping the project (default: No)
 5. **Site title** - Display name for your WordPress site
 6. **Admin username** - WordPress administrator username
-7. **Change WordPress options** - Apply preferred WordPress settings (default: Yes)
-8. **Change page settings** - Configure default pages and posts (default: Yes)
-9. **Install test data** - Import WordPress theme unit test data (default: No)
+7. **Admin password** - WordPress administrator password (default: password)
+8. **Change WordPress options** - Apply preferred WordPress settings (default: Yes)
+9. **Change page settings** - Configure default pages and posts (default: Yes)
+10. **Install test data** - Import WordPress theme unit test data (default: No)
 
 ## Default Configurations
 
@@ -73,9 +74,7 @@ Follow the interactive prompts to configure your WordPress project:
 ## Default Credentials
 
 -   **Admin email**: `admin@{projectname}.site`
--   **Admin password**: `admin`
-
-⚠️ **Change the default password in production environments**
+-   **Admin password**: `password` (configurable during setup)
 
 ## Project Access
 
