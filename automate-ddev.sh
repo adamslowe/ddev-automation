@@ -112,6 +112,10 @@ mkdir -p -- "$projectname" && cd -- "$projectname"
 # Create placeholder index.php to avoid DDEV warning
 touch index.php
 
+# Create a new DDEV project inside the newly-created folder
+# (Primary URL automatically set to `https://<folder>.ddev.site`)
+ddev config --project-type=wordpress --project-name="$projectname"
+
 # Set PHP version if specified
 if [ "$php_version" != "default" ]; then
     ddev config --php-version="$php_version"
@@ -121,10 +125,6 @@ fi
 if [ "$install_adminer" = "y" ]; then
     ddev add-on get ddev/ddev-adminer && ddev restart
 fi
-
-# Create a new DDEV project inside the newly-created folder
-# (Primary URL automatically set to `https://<folder>.ddev.site`)
-ddev config --project-type=wordpress --project-name="$projectname"
 
 ddev start
 
